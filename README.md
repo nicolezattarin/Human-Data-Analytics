@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: a microscope slide compressed and reconstructed by an autoencoder" width="100%" />
+  <img src="assets/cover.png" alt="A noisy blood cell image next to its smooth reconstruction" width="100%" />
 </p>
 
 # Human-Data-Analytics
